@@ -1,0 +1,8 @@
+{
+  "name": "liapf-alert",
+  "description": "",
+  "tag": "liapf-alert",
+  "files": ["liapf-alert.js", "liapf-alert.css"],
+  "channels": [],
+  "dependencies": []
+}
