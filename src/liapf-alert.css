@@ -10,9 +10,11 @@ dialog {
   overflow: hidden;
   display: none;
 }
+
 dialog[open] {
   display: block;
 }
+
 dialog::backdrop {
   background: transparent;
 }
@@ -55,12 +57,14 @@ header {
   justify-content: space-between;
   align-items: center;
 }
+
 header h3 {
   margin: 0;
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--color-text);
 }
+
 header liapf-simple-button {
   font-size: 1rem;
   line-height: 1;
@@ -76,9 +80,11 @@ header liapf-simple-button {
   font-size: 0.95rem;
   line-height: 1.5;
 }
+
 .modal-body p {
   margin: 0;
 }
+
 .modal-body[style*="text-align: start"] {
   align-items: flex-start;
 }
@@ -89,7 +95,8 @@ header liapf-simple-button {
   gap: 12px;
   margin-top: 8px;
 }
-.modal-actions button-atom {
+
+.modal-actions liapf-simple-button {
   margin: 0 auto;
 }
 
