@@ -61,7 +61,7 @@ header h3 {
   font-weight: 600;
   color: var(--color-text);
 }
-header button-atom {
+header liapf-simple-button {
   font-size: 1rem;
   line-height: 1;
 }
